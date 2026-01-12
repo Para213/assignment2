@@ -89,3 +89,15 @@ The application will start on `http://localhost:8080`.
   "amount": 150.00,
   "paymentMethod": "CREDIT_CARD"
 }
+```
+
+## API Usage
+
+### 2. Get All Orders
+**Endpoint:** `GET /api/orders`
+**Content-Type:** `application/json`
+
+**Example Payload (Credit Card):**
+```
+curl http://localhost:8080/api/orders
+```
